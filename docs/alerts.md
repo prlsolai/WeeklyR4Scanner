@@ -1,22 +1,7 @@
-# Alerts - 2026-12-05
+# Alerts - 2026-12-08
 
-- **ENTRY** AEGISVOPAK @ 300.25 - Weekly close crossed above yearly R4 293.92. SL (weekly SMA20) = 280.32. Market cap 33,384 Cr
-- **ENTRY** BHARATFORG @ 1804.00 - Weekly close crossed above yearly R4 1791.69. SL (weekly SMA20) = 1921.29. Market cap 88,156 Cr
-- **ENTRY** CGPOWER @ 815.80 - Weekly close crossed above yearly R4 803.02. SL (weekly SMA20) = 852.18. Market cap 128,531 Cr
-- **ENTRY** COFORGE @ 2122.00 - Weekly close crossed above yearly R4 2090.29. SL (weekly SMA20) = 1905.76. Market cap 94,028 Cr
-- **ENTRY** ENRIN @ 3359.80 - Weekly close crossed above yearly R4 3160.61. SL (weekly SMA20) = 3166.96. Market cap 119,649 Cr
-- **ENTRY** GMMPFAUDLR @ 1444.00 - Weekly close crossed above yearly R4 1328.20. SL (weekly SMA20) = 1197.04. Market cap 6,471 Cr
-- **ENTRY** GRAPHITE @ 828.00 - Weekly close crossed above yearly R4 824.29. SL (weekly SMA20) = 753.70. Market cap 16,143 Cr
-- **ENTRY** LMW @ 18100.00 - Weekly close crossed above yearly R4 17593.97. SL (weekly SMA20) = 17269.65. Market cap 19,342 Cr
-- **ENTRY** MANKIND @ 2750.00 - Weekly close crossed above yearly R4 2702.32. SL (weekly SMA20) = 2461.00. Market cap 113,598 Cr
-- **ENTRY** METROPOLIS @ 616.25 - Weekly close crossed above yearly R4 613.68. SL (weekly SMA20) = 566.57. Market cap 12,873 Cr
-- **ENTRY** PAYTM @ 1745.00 - Weekly close crossed above yearly R4 1742.27. SL (weekly SMA20) = 1657.42. Market cap 112,128 Cr
-- **ENTRY** PETRONET @ 345.00 - Weekly close crossed above yearly R4 331.64. SL (weekly SMA20) = 296.95. Market cap 51,750 Cr
-- **ENTRY** SENORES @ 1192.00 - Weekly close crossed above yearly R4 1103.86. SL (weekly SMA20) = 1312.40. Market cap 5,508 Cr
-- **ENTRY** SHRIPISTON @ 4231.90 - Weekly close crossed above yearly R4 4224.64. SL (weekly SMA20) = 4407.73. Market cap 19,559 Cr
-- **ENTRY** STARHEALTH @ 589.80 - Weekly close crossed above yearly R4 573.44. SL (weekly SMA20) = 563.56. Market cap 34,657 Cr
-- **ENTRY** SUVEN @ 295.10 - Weekly close crossed above yearly R4 273.43. SL (weekly SMA20) = 311.38. Market cap 8,347 Cr
-- **ENTRY** URBANCO @ 197.97 - Weekly close crossed above yearly R4 176.82. SL (weekly SMA20) = 159.60. Market cap 32,437 Cr
-- **ENTRY** VADILALIND @ 7306.50 - Weekly close crossed above yearly R4 7053.15. SL (weekly SMA20) = 7244.62. Market cap 5,256 Cr
-- **ENTRY** VARROC @ 828.00 - Weekly close crossed above yearly R4 787.13. SL (weekly SMA20) = 801.08. Market cap 12,650 Cr
-- **ENTRY** VRLLOG @ 335.30 - Weekly close crossed above yearly R4 327.89. SL (weekly SMA20) = 292.95. Market cap 5,578 Cr
+- **SL_HIT** BHARATFORG @ 1804.00 - Daily close below weekly SMA20. SL(SMA20)=1921.29, units=1, avg=1804.00, P/L=0.00%
+- **SL_HIT** CGPOWER @ 815.80 - Daily close below weekly SMA20. SL(SMA20)=852.18, units=1, avg=815.80, P/L=-0.00%
+- **SL_HIT** SENORES @ 1195.90 - Daily close below weekly SMA20. SL(SMA20)=1312.40, units=1, avg=1192.00, P/L=0.33%
+- **SL_HIT** SHRIPISTON @ 4216.50 - Daily close below weekly SMA20. SL(SMA20)=4407.73, units=1, avg=4231.90, P/L=-0.36%
+- **SL_HIT** SUVEN @ 295.40 - Daily close below weekly SMA20. SL(SMA20)=311.38, units=1, avg=295.10, P/L=0.10%
