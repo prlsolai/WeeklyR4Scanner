@@ -49,3 +49,6 @@ date,type,symbol,price,details
 2026-12-13,ENTRY,SUNPHARMA,1927.00,"Weekly close crossed above yearly R4 1902.35. SL (weekly SMA20) = 1867.06. Market cap 462,352 Cr"
 2026-12-13,ENTRY,TECHM,955.50,"Weekly close crossed above yearly R4 950.92. SL (weekly SMA20) = 841.94. Market cap 178,399 Cr"
 2026-12-13,ENTRY,TITAN,4811.80,"Weekly close crossed above yearly R4 4680.35. SL (weekly SMA20) = 4773.20. Market cap 426,957 Cr"
+2026-12-15,SL_HIT,PAYTM,1645.30,"Daily close below weekly SMA20. SL(SMA20)=1678.51, units=1, avg=1745.00, P/L=-5.71%"
+2026-12-15,SL_HIT,VARROC,799.35,"Daily close below weekly SMA20. SL(SMA20)=810.38, units=1, avg=828.00, P/L=-3.46%"
+2026-12-15,SL_HIT,BLUESTONE,733.80,"Daily close below weekly SMA20. SL(SMA20)=774.64, units=1, avg=709.20, P/L=3.47%"
