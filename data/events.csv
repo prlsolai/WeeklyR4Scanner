@@ -53,3 +53,5 @@ date,type,symbol,price,details
 2026-12-15,SL_HIT,VARROC,799.35,"Daily close below weekly SMA20. SL(SMA20)=810.38, units=1, avg=828.00, P/L=-3.46%"
 2026-12-15,SL_HIT,BLUESTONE,733.80,"Daily close below weekly SMA20. SL(SMA20)=774.64, units=1, avg=709.20, P/L=3.47%"
 2026-12-17,SL_HIT,TITAN,4734.00,"Daily close below weekly SMA20. SL(SMA20)=4768.77, units=1, avg=4811.80, P/L=-1.62%"
+2026-12-18,ENTRY,BLUESTONE,706.70,"Weekly close crossed above yearly R4 680.60. SL (weekly SMA20) = 774.52. Market cap 11,448 Cr"
+2026-12-18,ENTRY,TITAN,4811.80,"Weekly close crossed above yearly R4 4680.35. SL (weekly SMA20) = 4773.20. Market cap 413,718 Cr"
