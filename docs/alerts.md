@@ -1,7 +1,11 @@
-# Alerts - 2026-12-18
+# Alerts - 2026-12-19
 
-- **ENTRY** BLUESTONE @ 706.70 - Weekly close crossed above yearly R4 680.60. SL (weekly SMA20) = 774.52. Market cap 11,448 Cr
-- **ENTRY** TITAN @ 4811.80 - Weekly close crossed above yearly R4 4680.35. SL (weekly SMA20) = 4773.20. Market cap 413,718 Cr
-- **SL_HIT** ASKAUTOLTD @ 604.65 - Daily close below weekly SMA20. SL(SMA20)=618.59, units=1, avg=632.60, P/L=-4.42%
-- **SL_HIT** BLUESTONE @ 748.15 - Daily close below weekly SMA20. SL(SMA20)=774.52, units=1, avg=706.70, P/L=5.87%
-- **SL_HIT** TITAN @ 4662.60 - Daily close below weekly SMA20. SL(SMA20)=4773.20, units=1, avg=4811.80, P/L=-3.10%
+- **PYRAMID** SHRIPISTON @ 4589.60 - Weekly SMA20 4425.58 touched last entry. Added unit #2 at 4589.60. Stop now 4425.58
+- **ENTRY** AGIIL @ 379.80 - Weekly close crossed above yearly R4 362.34. SL (weekly SMA20) = 289.36. Market cap 5,129 Cr
+- **ENTRY** APLLTD @ 1120.00 - Weekly close crossed above yearly R4 1054.36. SL (weekly SMA20) = 893.13. Market cap 22,035 Cr
+- **ENTRY** ASTERDM @ 886.00 - Weekly close crossed above yearly R4 803.71. SL (weekly SMA20) = 756.69. Market cap 76,619 Cr
+- **ENTRY** GVT&D @ 4237.00 - Weekly close crossed above yearly R4 4232.09. SL (weekly SMA20) = 4219.78. Market cap 108,487 Cr
+- **ENTRY** KALYANKJIL @ 725.80 - Weekly close crossed above yearly R4 712.43. SL (weekly SMA20) = 605.95. Market cap 74,961 Cr
+- **ENTRY** KIRLPNU @ 750.00 - Weekly close crossed above yearly R4 693.47. SL (weekly SMA20) = 678.68. Market cap 9,736 Cr
+- **ENTRY** KPRMILL @ 1260.00 - Weekly close crossed above yearly R4 1258.17. SL (weekly SMA20) = 1141.45. Market cap 43,120 Cr
+- **ENTRY** PRIVISCL @ 3984.00 - Weekly close crossed above yearly R4 3920.69. SL (weekly SMA20) = 3524.98. Market cap 15,560 Cr
