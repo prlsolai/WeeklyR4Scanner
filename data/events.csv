@@ -79,3 +79,8 @@ date,type,symbol,price,details
 2026-12-29,SL_HIT,ARHAM,203.67,"Daily close below weekly SMA20. SL(SMA20)=207.46, units=1, avg=203.67, P/L=-0.00%"
 2026-12-30,SL_HIT,GRAPHITE,769.75,"Daily close below weekly SMA20. SL(SMA20)=775.08, units=1, avg=828.00, P/L=-7.04%"
 2027-01-01,SL_HIT,TITAN,4721.00,"Daily close below weekly SMA20. SL(SMA20)=4741.27, units=1, avg=4776.00, P/L=-1.15%"
+2027-01-02,ENTRY,ASKAUTOLTD,654.30,"Weekly close crossed above yearly R4 616.96. SL (weekly SMA20) = 617.00. Market cap 12,899 Cr"
+2027-01-02,ENTRY,BALAMINES,1660.00,"Weekly close crossed above yearly R4 1605.55. SL (weekly SMA20) = 1971.99. Market cap 5,379 Cr"
+2027-01-02,ENTRY,CGCL,234.40,"Weekly close crossed above yearly R4 229.68. SL (weekly SMA20) = 244.00. Market cap 26,306 Cr"
+2027-01-02,ENTRY,EICHERMOT,8846.00,"Weekly close crossed above yearly R4 8839.58. SL (weekly SMA20) = 7752.82. Market cap 242,865 Cr"
+2027-01-02,ENTRY,VARROC,788.15,"Weekly close crossed above yearly R4 787.13. SL (weekly SMA20) = 810.72. Market cap 12,043 Cr"
